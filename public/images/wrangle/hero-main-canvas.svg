@@ -1,0 +1,64 @@
+<svg width="1600" height="1040" viewBox="0 0 1600 1040" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1040" rx="42" fill="#0B1119"/>
+  <rect x="18" y="18" width="1564" height="1004" rx="30" fill="url(#bg)"/>
+  <rect x="58" y="58" width="1484" height="72" rx="18" fill="#0E1621"/>
+  <rect x="92" y="84" width="170" height="18" rx="9" fill="#E9EEF8" fill-opacity="0.94"/>
+  <rect x="284" y="84" width="108" height="18" rx="9" fill="#5C6878"/>
+  <rect x="1254" y="74" width="238" height="38" rx="19" fill="#EEF3FF"/>
+  <rect x="1274" y="86" width="86" height="12" rx="6" fill="#09111F"/>
+  <rect x="76" y="168" width="336" height="806" rx="28" fill="#0C131D"/>
+  <rect x="446" y="168" width="1078" height="806" rx="28" fill="#0C131D"/>
+  <rect x="102" y="202" width="284" height="54" rx="18" fill="#111A25"/>
+  <rect x="124" y="221" width="116" height="14" rx="7" fill="#B8C2D1"/>
+  <rect x="252" y="221" width="92" height="14" rx="7" fill="#6E7A8A"/>
+  <rect x="102" y="282" width="284" height="290" rx="24" fill="#101925"/>
+  <rect x="122" y="304" width="138" height="18" rx="9" fill="#F4F8FF"/>
+  <rect x="122" y="338" width="224" height="12" rx="6" fill="#627083"/>
+  <rect x="122" y="366" width="194" height="12" rx="6" fill="#4E5A69"/>
+  <rect x="122" y="410" width="244" height="128" rx="18" fill="url(#card1)"/>
+  <rect x="102" y="598" width="284" height="156" rx="24" fill="#101925"/>
+  <rect x="122" y="622" width="110" height="16" rx="8" fill="#DCE6F5"/>
+  <rect x="122" y="658" width="192" height="10" rx="5" fill="#54606E"/>
+  <rect x="122" y="690" width="236" height="40" rx="14" fill="#151F2B"/>
+  <rect x="474" y="202" width="392" height="86" rx="24" fill="#101925"/>
+  <rect x="498" y="228" width="138" height="18" rx="9" fill="#F4F8FF"/>
+  <rect x="498" y="258" width="224" height="10" rx="5" fill="#617082"/>
+  <rect x="890" y="202" width="606" height="86" rx="24" fill="url(#query)"/>
+  <rect x="918" y="229" width="312" height="18" rx="9" fill="#F5FAFF"/>
+  <rect x="1246" y="229" width="112" height="18" rx="9" fill="#8ED1FF"/>
+  <rect x="474" y="320" width="1022" height="624" rx="28" fill="#101925"/>
+  <rect x="500" y="350" width="174" height="18" rx="9" fill="#F4F8FF"/>
+  <rect x="694" y="350" width="122" height="18" rx="9" fill="#5B6978"/>
+  <rect x="500" y="398" width="308" height="232" rx="22" fill="#131E2A"/>
+  <rect x="828" y="398" width="308" height="232" rx="22" fill="#131E2A"/>
+  <rect x="1156" y="398" width="308" height="232" rx="22" fill="#131E2A"/>
+  <rect x="500" y="654" width="964" height="258" rx="22" fill="#131E2A"/>
+  <rect x="530" y="430" width="180" height="14" rx="7" fill="#DDE8F8"/>
+  <rect x="530" y="458" width="236" height="10" rx="5" fill="#627185"/>
+  <rect x="530" y="488" width="218" height="10" rx="5" fill="#4D5A69"/>
+  <rect x="530" y="526" width="248" height="74" rx="18" fill="url(#glow)"/>
+  <rect x="858" y="430" width="180" height="14" rx="7" fill="#DDE8F8"/>
+  <rect x="1186" y="430" width="180" height="14" rx="7" fill="#DDE8F8"/>
+  <rect x="530" y="690" width="208" height="14" rx="7" fill="#E7F2FF"/>
+  <rect x="530" y="720" width="886" height="10" rx="5" fill="#556171"/>
+  <rect x="530" y="748" width="814" height="10" rx="5" fill="#44505E"/>
+  <rect x="530" y="792" width="884" height="84" rx="18" fill="#101924"/>
+  <defs>
+    <linearGradient id="bg" x1="800" y1="18" x2="800" y2="1022" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1520"/>
+      <stop offset="1" stop-color="#091019"/>
+    </linearGradient>
+    <linearGradient id="query" x1="890" y1="202" x2="1496" y2="288" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#182435"/>
+      <stop offset="1" stop-color="#0F1A26"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="122" y1="410" x2="366" y2="538" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#193454"/>
+      <stop offset="1" stop-color="#0E1824"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="530" y1="526" x2="778" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#214C7E"/>
+      <stop offset="1" stop-color="#101924"/>
+    </linearGradient>
+  </defs>
+</svg>

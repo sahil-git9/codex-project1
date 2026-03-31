@@ -1,0 +1,19 @@
+<svg width="920" height="720" viewBox="0 0 920 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="920" height="720" rx="24" fill="#0A1119"/>
+  <rect x="14" y="14" width="892" height="692" rx="20" fill="#0E1520"/>
+  <rect x="38" y="40" width="844" height="60" rx="16" fill="#111A25"/>
+  <rect x="62" y="63" width="192" height="14" rx="7" fill="#EEF4FF"/>
+  <rect x="38" y="128" width="844" height="550" rx="22" fill="#101A26"/>
+  <rect x="68" y="164" width="168" height="18" rx="9" fill="#F4F8FF"/>
+  <rect x="68" y="198" width="284" height="10" rx="5" fill="#617084"/>
+  <rect x="68" y="244" width="380" height="188" rx="20" fill="#131E2A"/>
+  <rect x="472" y="244" width="380" height="188" rx="20" fill="url(#n)"/>
+  <rect x="68" y="460" width="784" height="90" rx="18" fill="#131E2A"/>
+  <rect x="68" y="578" width="784" height="70" rx="18" fill="#131E2A"/>
+  <defs>
+    <linearGradient id="n" x1="472" y1="244" x2="852" y2="432" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#23476F"/>
+      <stop offset="1" stop-color="#121B27"/>
+    </linearGradient>
+  </defs>
+</svg>
